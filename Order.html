@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order - Spice Restaurant</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color:cadetblue;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: brown;
+            color: white;
+            padding: 20px;
+        }
+
+        .order {
+            background-color:palevioletred;
+            width: 400px;
+            margin: 30px auto;
+            padding: 25px;
+            border: 2px solid brown;
+        }
+
+        input, select {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: brown;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .back {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back:hover {
+    background-color: darkred;
+}
+
+    </style>
+</head>
+
+<body>
+
+    
+    <button class="back" onclick="history.back()">⬅ Back</button><br><br><br>
+
+    <h1>🍴 Order Your Food</h1>
+
+    <div class="order">
+
+        <h2>Spice Restaurant</h2>
+
+        <input type="text" placeholder="Enter Your Name">
+
+        <input type="text" placeholder="Enter Phone Number">
+
+        <select>
+            <option>Select Food</option>
+            <option>Pizza</option>
+            <option>Paneer Tikka</option>
+            <option>Veg Biryani</option>
+            <option>Chicken Biryani</option>
+            <option>Cold Coffee</option>
+        </select>
+
+        <input type="number" placeholder="Quantity">
+
+        <input type="text" placeholder="Enter Address">
+
+        <br>
+
+        <button>Place Order</button>
+
+    </div>
+
+</body>
+</html>

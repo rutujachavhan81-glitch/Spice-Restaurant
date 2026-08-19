@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color:cadetblue;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: brown;
+            color: white;
+            padding: 20px;
+        }
+
+        h2 {
+            color: brown;
+        }
+
+        .menu {
+            background-color:antiquewhite;
+            width: 350px;
+            margin: 20px auto;
+            padding: 15px;
+            border: 1px solid brown;
+        }
+
+        p {
+            font-size: 18px;
+        } 
+
+          .back {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back:hover {
+    background-color: darkred;
+}
+
+
+    </style>
+
+    <marquee>
+        🍕 Welcome to Spice Restaurant Menu 🍛 | 🍔 Delicious Food Available Here 🥤
+    </marquee>
+
+</head>
+
+<body>
+
+    
+    <button class="back" onclick="history.back()">⬅ Back</button><br><br><br>
+
+    <h1>🍴 Our Food Menu</h1>
+
+    <div class="menu">
+        <h2>🥗 Starters</h2>
+        <p>French Fries - ₹100</p>
+        <p>Paneer Tikka - ₹150</p>
+        <p>Veg Manchurian - ₹130</p>
+    </div>
+
+    <div class="menu">
+        <h2>🍛 Main Course</h2>
+        <p>Veg Biryani - ₹180</p>
+        <p>Paneer Masala - ₹200</p>
+        <p>Dal Tadka - ₹150</p>
+    </div>
+
+    <div class="menu">
+        <h2>🍗 Non-Veg</h2>
+        <p>Chicken Biryani - ₹250</p>
+        <p>Chicken Tikka - ₹280</p>
+        <p>Chicken Curry - ₹220</p>
+    </div>
+
+    <div class="menu">
+        <h2>🥤 Drinks</h2>
+        <p>Cold Drink - ₹50</p>
+        <p>Fresh Lime - ₹60</p>
+        <p>Cold Coffee - ₹100</p>
+    </div>
+
+</body>
+</html>
